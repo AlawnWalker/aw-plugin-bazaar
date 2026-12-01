@@ -308,6 +308,19 @@
             },
             "versions": [
                 {
+                    "version": "0.1.1",
+                    "publishTimestamp": 1796100490,
+                    "source": {
+                        "type": "git",
+                        "url": "https://github.com/AlawnWalker/trace32-plugin",
+                        "commit": "1eec922eff470ac23d09afd2821475647cac2ee4"
+                    },
+                    "engines": {
+                        "dsh": ">=0.2.1-rc.2"
+                    },
+                    "notes": "纯知识/排错条目：SKILL.md 增加 System Ready 才可 DO；docs/04 两条坑（System Ready 时序、PRACTICE 编辑器开着时 t32rem DO 静默不执行）；docs/05 两条排查项"
+                },
+                {
                     "version": "0.1.0",
                     "publishTimestamp": 1795767602,
                     "source": {
