@@ -308,6 +308,19 @@
             },
             "versions": [
                 {
+                    "version": "0.1.2",
+                    "publishTimestamp": 1796354172,
+                    "source": {
+                        "type": "git",
+                        "url": "https://github.com/AlawnWalker/trace32-plugin",
+                        "commit": "d2b2c31384b910cc7766b31620a2777057fb6cee"
+                    },
+                    "engines": {
+                        "dsh": ">=0.2.1-rc.2"
+                    },
+                    "notes": "补连接序列与 RCL/DO 节奏：单发 Mode Up 前先跑平台连接序列、Register(PC) 就绪判据、DO 路径用 /、t32rem 应答滞后、DO 长脚本勿立即查状态/补 Go、STATE.RUN/attach 语义、慢启动以串口判进度"
+                },
+                {
                     "version": "0.1.1",
                     "publishTimestamp": 1796100490,
                     "source": {
