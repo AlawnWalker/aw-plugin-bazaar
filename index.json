@@ -248,16 +248,17 @@
             },
             "versions": [
                 {
-                    "version": "0.1.0",
-                    "publishTimestamp": 1795767597,
+                    "version": "0.1.1",
+                    "publishTimestamp": 1796894757,
                     "source": {
                         "type": "git",
                         "url": "https://github.com/AlawnWalker/onenote-plugin",
-                        "commit": "14120714318bc7e8218c875191204d4907277942"
+                        "commit": "38cc28f21b4b8092a6d0286f42f582f50c4f5861"
                     },
                     "engines": {
                         "dsh": ">=0.2.1-rc.2"
-                    }
+                    },
+                    "notes": "默认 codePrefix 为空，不再写代码块竖线；旧页面 gutter 仍按原配置读取"
                 }
             ]
         },
