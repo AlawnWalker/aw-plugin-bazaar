@@ -183,17 +183,17 @@
             },
             "versions": [
                 {
-                    "version": "0.1.0",
-                    "publishTimestamp": 1795767586,
+                    "version": "0.1.1",
+                    "publishTimestamp": 1797216875,
                     "source": {
                         "type": "git",
                         "url": "https://github.com/AlawnWalker/peer-link",
-                        "commit": "85de27b550991082840b6c510bfdff16717c526f"
+                        "commit": "4fdb98bd17316a3546f213982c1ac1cdbe8b44d0"
                     },
                     "engines": {
                         "dsh": ">=0.2.1-rc.2"
                     },
-                    "notes": "命名统一为 <label> [DSH] · <host>；修 resolveBy 的 slug 失配（曾静默丢消息）与 peer_list 的 lossless JSON"
+                    "notes": "会话重启后按 sessionId/名称自动跟随，本地就地刷新，tar 上传与 tunnel 重建加固"
                 }
             ]
         },
