@@ -183,6 +183,19 @@
             },
             "versions": [
                 {
+                    "version": "0.2.1",
+                    "publishTimestamp": 1797407031,
+                    "source": {
+                        "type": "git",
+                        "url": "https://github.com/AlawnWalker/peer-link",
+                        "commit": "266847a20621babc5774b99d66a58652a72afee2"
+                    },
+                    "engines": {
+                        "dsh": ">=0.2.1-rc.2"
+                    },
+                    "notes": "修复 host hub 跨主机同名会话合成记录冲突、远端重复记录 canonical sessionId 检查；DSH 在 hub 覆盖主机时正式停用并清理 WSL anchor 镜像"
+                },
+                {
                     "version": "0.2.0",
                     "publishTimestamp": 1797404811,
                     "source": {
