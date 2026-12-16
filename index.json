@@ -183,6 +183,19 @@
             },
             "versions": [
                 {
+                    "version": "0.2.0",
+                    "publishTimestamp": 1797404811,
+                    "source": {
+                        "type": "git",
+                        "url": "https://github.com/AlawnWalker/peer-link",
+                        "commit": "fee8cbf680a241d4e83b7c74ef90c6cf7bb10702"
+                    },
+                    "engines": {
+                        "dsh": ">=0.2.1-rc.2"
+                    },
+                    "notes": "主机级共享 hub：一条 SSH 连接承载多 route，按 canonical sessionId 路由；local/remote hub、record keeper、动态 route_state 与 DSH hub transport；旧 pair/remote 寻址兼容"
+                },
+                {
                     "version": "0.1.1",
                     "publishTimestamp": 1797216875,
                     "source": {
