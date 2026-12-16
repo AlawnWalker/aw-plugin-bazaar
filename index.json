@@ -183,6 +183,19 @@
             },
             "versions": [
                 {
+                    "version": "0.2.2",
+                    "publishTimestamp": 1797409513,
+                    "source": {
+                        "type": "git",
+                        "url": "https://github.com/AlawnWalker/peer-link",
+                        "commit": "a66ec30e887f51d1c81123d2ed1ee0493102a567"
+                    },
+                    "engines": {
+                        "dsh": ">=0.2.1-rc.2"
+                    },
+                    "notes": "恢复 hub 合成记录旧式“<会话> [CC] · <host>”名称，并在两端透传会话真实 cwd"
+                },
+                {
                     "version": "0.2.1",
                     "publishTimestamp": 1797407031,
                     "source": {
