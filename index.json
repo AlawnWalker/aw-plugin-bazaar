@@ -287,6 +287,19 @@
             },
             "versions": [
                 {
+                    "version": "0.1.2",
+                    "publishTimestamp": 1797921803,
+                    "source": {
+                        "type": "git",
+                        "url": "https://github.com/AlawnWalker/onenote-plugin",
+                        "commit": "4b9246246c0475c5d0d113081d155ba6bb29125b"
+                    },
+                    "engines": {
+                        "dsh": ">=0.2.1-rc.2"
+                    },
+                    "notes": "列表格式：无序只保留项目符号，有序使用纯编号段落（不叠加项目符号）；剥离列表项正文开头的冗余序号/符号，保留缩进与 1.0 等正文数字"
+                },
+                {
                     "version": "0.1.1",
                     "publishTimestamp": 1796894757,
                     "source": {
