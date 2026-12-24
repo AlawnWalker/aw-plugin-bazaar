@@ -287,6 +287,19 @@
             },
             "versions": [
                 {
+                    "version": "0.1.3",
+                    "publishTimestamp": 1798102275,
+                    "source": {
+                        "type": "git",
+                        "url": "https://github.com/AlawnWalker/onenote-plugin",
+                        "commit": "ffd779ccd3cfd4b0f6172d754189c6f9431411f9"
+                    },
+                    "engines": {
+                        "dsh": ">=0.2.1-rc.2"
+                    },
+                    "notes": "多级 bullet：修复标题后紧跟缩进列表时的层级错位；默认每级符号 20/1/13/8；代码字体 NSimSun 且字号 = 正文−0.5pt，H2/H3/项目符号字号也按正文相对计算（+4/+2/−1）；工具描述补充 2 空格=1 级与约 73 半角列代码行宽提示。"
+                },
+                {
                     "version": "0.1.2",
                     "publishTimestamp": 1797921803,
                     "source": {
