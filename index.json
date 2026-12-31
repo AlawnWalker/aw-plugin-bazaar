@@ -183,6 +183,19 @@
             },
             "versions": [
                 {
+                    "version": "0.2.3",
+                    "publishTimestamp": 1798713315,
+                    "source": {
+                        "type": "git",
+                        "url": "https://github.com/AlawnWalker/peer-link",
+                        "commit": "04813269ed973fa6bbd833f8bdef6f34ccd6c7fd"
+                    },
+                    "engines": {
+                        "dsh": ">=0.2.1-rc.2"
+                    },
+                    "notes": "DSH /list-agents：CC 用户界面同格式 [status] · name · cwd · started；合并本地 DSH 与 CC 镜像/remote peer（同机同 agent 裸名，跨机/异 agent 带 [CC]/[DSH] + host）；peer_list 增加 title/status/startedAt；修复 WSL anchor 并发生成重复记录、relay 镜像记录被误判重复导致端点丢失；started 改用会话 createdAt。"
+                },
+                {
                     "version": "0.2.2",
                     "publishTimestamp": 1797409513,
                     "source": {
